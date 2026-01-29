@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f4f4f4;
+    color: #222;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: 700;
+    color: blue;
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 15px;
+
+}
+
+
+.btn{
+    font-size: 14px;
+    background: blue;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+}
+
+.btn a{
+    color: white;
+}
+
+.color{
+    color: black;
+}
+
+span{
+    color: orangered;
+}
+
+.links .color:hover{ 
+    color: blue;
+}
+
+.btn a:hover{
+    border: 1px solid black;
+    color: blue;
+}
+
+.container{
+    min-height: Calc( 100vh - 90px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.content{
+    max-width: 800px;
+}
+
+.badge{
+    margin-bottom: 25px;
+    padding: 6px 14px;
+    font-size: 13px;
+    display: inline-block;
+    color: orangered;
+}
+
+.content h1{
+    font-size: 53px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.content p{
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 25px auto 40px;
+    max-width: 620px;
+    
+}
+
+.cta{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.browse-btn{
+    background: blue;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.video-btn{
+    background: transparent;
+    color: blue;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    border: 1px solid blue;
+}
+
+.floating{
+    position: absolute;
+    color: blue;
+    opacity: 0.8;
+    font-size: 20px;
+
+}
+
+.icon-1{
+    top: 40%;
+    left: 15%;
+}
+
+.icon-2{
+    top: 55%;
+    left: 19%;
+}
+
+.icon-3{
+    top: 35%;
+    right: 18%;
+}
+
+.icon-4{
+    bottom: 30%;
+    left: 30%;
+}
+
+.icon-5{
+    bottom: 35%;
+    right: 30%;
+}
+
